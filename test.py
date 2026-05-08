@@ -1,0 +1,1 @@
+#pip install pandas torchinfo matplotlib timm positional-encodings[pytorch]

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+*.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editor files
+*.swp
+*.swo
+*.tmp
+
+# Training data and generated artifacts
+data/
+logs/
+saved_models/
+model/Figure/
+model/test_value.npz
+
+# Model and data binaries
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.pkl
+
